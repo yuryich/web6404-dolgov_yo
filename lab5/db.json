@@ -1,0 +1,79 @@
+{
+    "/api/menu": {
+        "get": {
+            "updatedAt": "2026-12-06T09:00:00+04:00",
+            "drinks": [
+                {
+                    "id": 1,
+                    "name": "Капучино «Котик»",
+                    "description": "Эспрессо, молочная пена и котик на ней",
+                    "volume": "300 мл",
+                    "price": 260,
+                    "tag": "hit",
+                    "available": true
+                },
+                {
+                    "id": 2,
+                    "name": "Латте «Панда»",
+                    "description": "Мягкий латте с пандой",
+                    "volume": "400 мл",
+                    "price": 290,
+                    "tag": null,
+                    "available": true
+                },
+                {
+                    "id": 3,
+                    "name": "Флэт уайт «Мишка»",
+                    "description": "Двойной эспрессо и плюшевый мишка",
+                    "volume": "200 мл",
+                    "price": 270,
+                    "tag": null,
+                    "available": true
+                },
+                {
+                    "id": 4,
+                    "name": "Раф «Лисёнок»",
+                    "description": "Сливочный раф с карамелью",
+                    "volume": "350 мл",
+                    "price": 310,
+                    "tag": "new",
+                    "available": true
+                },
+                {
+                    "id": 5,
+                    "name": "Какао «Зайка»",
+                    "description": "Для тех, кто без кофеина",
+                    "volume": "300 мл",
+                    "price": 240,
+                    "tag": null,
+                    "available": false
+                },
+                {
+                    "id": 6,
+                    "name": "Овсяный латте",
+                    "description": "На овсяном молоке, любой рисунок",
+                    "volume": "400 мл",
+                    "price": 320,
+                    "tag": "veg",
+                    "available": true
+                },
+                {
+                    "id": 7,
+                    "name": "Эспрессо",
+                    "description": "Без пены — значит, без котика :(",
+                    "volume": "30 мл",
+                    "price": 150,
+                    "tag": null,
+                    "available": true
+                }
+            ]
+        }
+    },
+    "/api/orders": {
+        "post": {
+            "success": true,
+            "orderId": 1024,
+            "message": "Заказ принят! Лазер уже разогревается."
+        }
+    }
+}
