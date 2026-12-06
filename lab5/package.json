@@ -1,0 +1,12 @@
+{
+  "name": "murlatte-lab5",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Котокафе «Мурлатте»: лабораторная работа №5 (события и асинхронность)",
+  "scripts": {
+    "server": "mock-json-server db.json --port=8000"
+  },
+  "devDependencies": {
+    "mock-json-server": "^1.3.6"
+  }
+}
